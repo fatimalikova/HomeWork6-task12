@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Task-10\\Task10.csproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]
